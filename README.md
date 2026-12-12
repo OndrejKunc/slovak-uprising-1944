@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This project has moved to [Deciphered History](https://github.com/OndrejKunc/deciphered-history/tree/main/slovak-uprising-1944).** Follow the link for the latest results, source material and code. This copy remains available for earlier citations.
+
 # Four encrypted telegrams from the Slovak National Uprising
 
 On 10 September 1944, the Slovak Foreign Ministry sent two coded telegrams to Bern. The next day, it sent two more to Stockholm. I used **GPT-6.3 Astra** to help decipher all four.
